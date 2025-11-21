@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ATM Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Login Screen -->
+    <div id="loginBox">
+        <h5>ATM Login</h5>
+        <input type="password" id="pin" placeholder="Enter PIN">
+        <button onclick="login()">Login</button>
+        <p id="errorMsg"></p>
+    </div>
+
+    <!-- Main Menu -->
+    <div id="menuBox" style="display:none;">
+        <h2>Welcome</h2>
+        <button onclick="checkBalance()">Balance</button>
+        <button onclick="showWithdraw()">Withdraw</button>
+        <button onclick="showDeposit()">Deposit</button>
+        <button onclick="showHistory()">Mini Statement</button>
+    </div>
+
+    <!-- Withdraw -->
+    <div id="withdrawBox" style="display:none;">
+        <h2>Withdraw Money</h2>
+        <input type="number" id="withdrawAmount" placeholder="Enter amount">
+        <button onclick="withdraw()">Withdraw</button>
+    </div>
+
+    <!-- Deposit -->
+    <div id="depositBox" style="display:none;">
+        <h2>Deposit Money</h2>
+        <input type="number" id="depositAmount" placeholder="Enter amount">
+        <button onclick="deposit()">Deposit</button>
+    </div>
+
+    <!-- History -->
+    <div id="historyBox" style="display:none;">
+        <h2>Mini Statement</h2>
+        <ul id="historyList"></ul>
+    </div>
+
+</div>
+
+
+<script src="./script.js"></script>
+
+
+
+
+</body>
+</html>
